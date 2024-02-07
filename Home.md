@@ -2,4 +2,7 @@ This top-level page is just a table of contents.
 
 ## Relating to the purpose of OctoberProject:
 
-* [What is this?](https://github.com/jmdisher/OctoberProject/wiki/What-is-this%3F)
+* [What is this?](https://github.com/jmdisher/OctoberProject/wiki/What-is-this%3F) - A summary of what OctoberProject is and its current state
+* [Design Goals](https://github.com/jmdisher/OctoberProject/wiki/Design-Goals) - A description of the planned exploration of OctoberProject, on a technical level
+* [Roadmap](https://github.com/jmdisher/OctoberProject/wiki/Roadmap) - A rough sketch of the project plan in terms of priorities and releases (although this is highly subject to change at this early point)
+* [End-to-end High-level Logic](https://github.com/jmdisher/OctoberProject/wiki/End%E2%80%90to%E2%80%90end-High%E2%80%90level-Logic) - A brief description of how logic moves across the system, from client to server and back to client
