@@ -1,0 +1,46 @@
+Here is a sketch of the rough project plan for OctoberProject (much of this also applies to [OctoberPlains](https://github.com/jmdisher/OctoberPlains)).
+
+These plans should be considered subject to change as they are really just intended to demonstrate the priority and roll-out plan for features and mechanics.  A key distinction here is that **demo** releases are considered just "tech demos" and they will be _very rough_ to use.  **pre** is for pre-releases which are still subject to substantial changes but should be more generally considered "usable".  **rc** is for the release candidates, meaning that they will only see changes related to large bugs or performance problems, but not feature-level work.
+
+* **0.0-demo0** (released 2024-02-06)
+  * Initial demo
+* **0.0-demo1**
+  * infinite worlds
+  * vector movement
+  * consequence update design
+* **0.0-demo2**
+  * crafting table
+  * furnace
+  * electricity experiments
+* **0.0-demo3**
+  * falling debris items
+  * flowing water
+  * performance stress tests
+* **0.0-demo4**
+  * lighting mechanism
+  * farming
+* **0.0-demo5**
+  * health
+  * hunger
+  * combat
+* **0.0-demo6**
+  * tools (including bucket)
+  * mining speed
+  * electric tools
+* **0.0-demo7**
+  * logic powder
+  * doors
+  * automation
+* **0.0-demo8**
+  * armour
+  * mobs
+* **1.0-pre0**
+  * network optimization
+* **1.0-pre1**
+  * graphics replacement
+* **1.0-rc1**
+  * logic loop optimization
+
+Ideas being delayed until **1.1** development begins (after **1.0** is complete):
+* riding entities
+* declarative crafting mechanics
