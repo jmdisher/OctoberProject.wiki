@@ -7,7 +7,7 @@ These plans should be considered subject to change as they are really just inten
 * **0.0-demo1**
   * infinite worlds
   * vector movement
-  * consequence update design
+  * consequence update design ([ae3f66b31454fd334bd615bb78e3c36af59d8c5c](https://github.com/jmdisher/OctoberProject/commit/ae3f66b31454fd334bd615bb78e3c36af59d8c5c))
 * **0.0-demo2**
   * crafting table
   * furnace
@@ -17,7 +17,7 @@ These plans should be considered subject to change as they are really just inten
   * flowing water
   * performance stress tests
 * **0.0-demo4**
-  * lighting mechanism
+  * lighting mechanic
   * farming
 * **0.0-demo5**
   * health
