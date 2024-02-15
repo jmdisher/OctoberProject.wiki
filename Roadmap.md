@@ -5,7 +5,7 @@ These plans should be considered subject to change as they are really just inten
 * **0.0-demo0** (released 2024-02-06)
   * Initial demo
 * **0.0-demo1**
-  * infinite worlds
+  * infinite worlds ([68be64cc9de683f0f2f7ba3e1416651d23c58493](https://github.com/jmdisher/OctoberProject/commit/68be64cc9de683f0f2f7ba3e1416651d23c58493))
   * vector movement
   * consequence update design ([ae3f66b31454fd334bd615bb78e3c36af59d8c5c](https://github.com/jmdisher/OctoberProject/commit/ae3f66b31454fd334bd615bb78e3c36af59d8c5c))
 * **0.0-demo2**
