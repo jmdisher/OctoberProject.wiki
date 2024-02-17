@@ -46,7 +46,8 @@ The current implementation considers the following inputs:
 
 The server's TickRunner then uses a scheduling system to enqueue entity commands for a given tick.  This scheduling system checks how long the command should take, in milliseconds, and uses that to determine what can be scheduled in a single tick, potentially allowing an "in-progress" action to be held across multiple ticks.
 
-This approach generally works but does have a few problems:
+
+### This approach generally works but does have a few problems:
 
 * it means that only one command can act on a given entity at a given point in time so, for example, deciding to craft something would prevent the entity from falling.  This could be addressed by making all commands handle common "passive" operations, though.
 * if the entity falls behind in how quickly it can send commands to the server, it will never be able to catch up since even "do nothing" commands take up the entire schedule (which is unfortunate since it otherwise handles being heavily out of sync very well)
@@ -71,3 +72,11 @@ This approach would be similar to the one currently used but would instead encod
 
 This would have a similar complexity to the repackaging solution, so isn't really helpful, but is listed here since we might want it in future to handle things like surface friction.
 
+
+## Current plan
+
+The current plan to address the issues involves:
+
+* we will add a general helper for handling passive actions and call it from the active commands
+* we will not send "do nothing" movement commands from the client if they actually do nothing (neither moving nor accounting for z-movement)
+* we will limit the server-side per-entity command queue and disconnect clients which flood the server or fall too far behind
