@@ -4,16 +4,16 @@ These plans should be considered subject to change as they are really just inten
 
 * **0.0-demo0** (released 2024-02-06)
   * Initial demo
-* **0.0-demo1**
+* **0.0-demo1** (released 2024-02-22)
   * infinite worlds ([68be64cc9de683f0f2f7ba3e1416651d23c58493](https://github.com/jmdisher/OctoberProject/commit/68be64cc9de683f0f2f7ba3e1416651d23c58493))
   * ~vector movement~ (removed as this doesn't solve an actual problem)
     * see https://github.com/jmdisher/OctoberProject/wiki/Design-question-%E2%80%90-Entity-movement-on-server#current-plan for updated plan
   * consequence update design ([ae3f66b31454fd334bd615bb78e3c36af59d8c5c](https://github.com/jmdisher/OctoberProject/commit/ae3f66b31454fd334bd615bb78e3c36af59d8c5c))
-  * send "cancel" command from the client on escape
 * **0.0-demo2**
   * crafting table
   * furnace
   * electricity experiments
+  * send "cancel" command from the client on escape
 * **0.0-demo3**
   * falling debris items
   * flowing water
