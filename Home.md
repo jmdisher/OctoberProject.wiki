@@ -11,3 +11,8 @@ This top-level page is just a table of contents.
 ## Open design questions:
 
 * [Entity movement on server](https://github.com/jmdisher/OctoberProject/wiki/Design-question-%E2%80%90-Entity-movement-on-server) - Ideas around how to optimally handle entity movement rules and command encoding across client and server
+
+
+## Other notes:
+
+* [Observations and lessons learned](https://github.com/jmdisher/OctoberProject/wiki/Observations-and-Lessons-Learned) - A description of ideas which have evolved over time in terms of how to design or conceptualize the system.
