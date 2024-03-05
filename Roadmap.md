@@ -12,28 +12,31 @@ These plans should be considered subject to change as they are really just inten
 * **0.0-demo2**
   * crafting table
   * furnace
-  * electricity experiments
   * send "cancel" command from the client on escape
 * **0.0-demo3**
+  * split items by those which can be blocks and those which are inventory-only
+  * electricity experiments
+  * expand resource types and include them in default cuboid generation
+* **0.0-demo4**
   * falling debris items
   * flowing water
   * performance stress tests
-* **0.0-demo4**
+* **0.0-demo5**
   * lighting mechanic
   * farming
-* **0.0-demo5**
+* **0.0-demo6**
   * health
   * hunger
   * combat
-* **0.0-demo6**
+* **0.0-demo7**
   * tools (including bucket)
   * mining speed
   * electric tools
-* **0.0-demo7**
+* **0.0-demo8**
   * logic powder
   * doors
   * automation
-* **0.0-demo8**
+* **0.0-demo9**
   * armour
   * mobs
 * **1.0-pre0**
