@@ -9,7 +9,7 @@ These plans should be considered subject to change as they are really just inten
   * ~vector movement~ (removed as this doesn't solve an actual problem)
     * see https://github.com/jmdisher/OctoberProject/wiki/Design-question-%E2%80%90-Entity-movement-on-server#current-plan for updated plan
   * consequence update design ([ae3f66b31454fd334bd615bb78e3c36af59d8c5c](https://github.com/jmdisher/OctoberProject/commit/ae3f66b31454fd334bd615bb78e3c36af59d8c5c))
-* **0.0-demo2**
+* **0.0-demo2** (released 2024-03-05)
   * crafting table
   * furnace
   * send "cancel" command from the client on escape
