@@ -12,10 +12,8 @@ These plans should be considered subject to change as they are really just inten
 * **0.0-demo2** (released 2024-03-05)
   * crafting table
   * furnace
-  * send "cancel" command from the client on escape
-* **0.0-demo3**
+* **0.0-demo3** ([released 2024-03-10](https://github.com/jmdisher/OctoberProject/releases/tag/v0.0-demo3))
   * split items by those which can be blocks and those which are inventory-only
-  * electricity experiments
   * expand resource types and include them in default cuboid generation
 * **0.0-demo4**
   * falling debris items
@@ -24,6 +22,7 @@ These plans should be considered subject to change as they are really just inten
 * **0.0-demo5**
   * lighting mechanic
   * farming
+  * data-based item definitions and crafting
 * **0.0-demo6**
   * health
   * hunger
@@ -31,7 +30,6 @@ These plans should be considered subject to change as they are really just inten
 * **0.0-demo7**
   * tools (including bucket)
   * mining speed
-  * electric tools
 * **0.0-demo8**
   * logic powder
   * doors
@@ -46,6 +44,8 @@ These plans should be considered subject to change as they are really just inten
 * **1.0-rc1**
   * logic loop optimization
 
-Ideas being delayed until **1.1** development begins (after **1.0** is complete):
-* riding entities
-* declarative crafting mechanics
+
+## Future ideas for post-1.0 release
+
+* **electricity** - this was pushed out as it will do little to drive the actual design and implementation and can be added on top, as a feature.  This may change if it is determined to be a useful way of exposing possible design directions
+* **riding entities** - there are still some open questions regarding how generalized to make this (for example, can multiple players be in the same *vehicle*?)
