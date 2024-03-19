@@ -15,7 +15,7 @@ These plans should be considered subject to change as they are really just inten
 * **0.0-demo3** ([released 2024-03-10](https://github.com/jmdisher/OctoberProject/releases/tag/v0.0-demo3))
   * split items by those which can be blocks and those which are inventory-only
   * expand resource types and include them in default cuboid generation
-* **0.0-demo4**
+* **0.0-demo4** ([released 2024-03-18](https://github.com/jmdisher/OctoberProject/releases/tag/v0.0-demo4))
   * falling debris items
   * flowing water
   * performance stress tests
