@@ -19,7 +19,7 @@ These plans should be considered subject to change as they are really just inten
   * falling debris items
   * flowing water
   * performance stress tests
-* **0.0-demo5**
+* **0.0-demo5** ([released 2024-03-30](https://github.com/jmdisher/OctoberProject/releases/tag/v0.0-demo5))
   * lighting mechanic
   * farming
   * data-based item definitions and crafting
