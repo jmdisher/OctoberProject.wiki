@@ -27,7 +27,7 @@ These plans should be considered subject to change as they are really just inten
   * health
   * hunger
   * combat
-* **0.0-demo7**
+* **0.0-demo7** ([released 2024-04-29](https://github.com/jmdisher/OctoberProject/releases/tag/v0.0-demo7))
   * tools (including bucket)
   * weapons and armour
   * mining speed
