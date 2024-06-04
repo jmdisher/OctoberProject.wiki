@@ -31,7 +31,7 @@ These plans should be considered subject to change as they are really just inten
   * tools (including bucket)
   * weapons and armour
   * mining speed
-* **0.0-demo8**
+* **0.0-demo8** ([released 2024-06-04](https://github.com/jmdisher/OctoberProject/releases/tag/v0.0-demo8))
   * mobs (livestock and enemies)
 * **0.0-demo9**
   * logic powder
