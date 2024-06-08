@@ -37,6 +37,8 @@ These plans should be considered subject to change as they are really just inten
   * logic powder
   * doors
   * automation
+* **0.0-demo10**
+  * swimming/drowning mechanic
 * **1.0-pre0**
   * network optimization
 * **1.0-pre1**
