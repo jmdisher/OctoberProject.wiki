@@ -1,6 +1,11 @@
 Here is a sketch of the rough project plan for OctoberProject (much of this also applies to [OctoberPlains](https://github.com/jmdisher/OctoberPlains)).
 
-These plans should be considered subject to change as they are really just intended to demonstrate the priority and roll-out plan for features and mechanics.  A key distinction here is that **demo** releases are considered just "tech demos" and they will be _very rough_ to use.  **pre** is for pre-releases which are still subject to substantial changes but should be more generally considered "usable".  **rc** is for the release candidates, meaning that they will only see changes related to large bugs or performance problems, but not feature-level work.
+
+## Demo releases
+
+Anything labelled as a **demo** should be considered a _very rough_ tech demo.  These exist to demonstrate mechanics as they are added but will feel very incomplete, unbalanced, and potentially unstable.
+
+**The demo release cycle is considered complete**
 
 * **0.0-demo0** (released 2024-02-06)
   * Initial demo
@@ -37,14 +42,41 @@ These plans should be considered subject to change as they are really just inten
   * logic powder
   * doors
   * automation
-* **0.0-demo10**
+* **0.0-demo10** ([released 2024-07-13](https://github.com/jmdisher/OctoberProject/releases/tag/v0.0-demo10))
   * swimming/drowning mechanic
+  * vector-based movement
+
+
+## Pre-releases
+
+Anything labelled as **pre** should be considered rough and unfinished but should include all the core mechanics planned for the final release.  These releases are likely to still feel unfinished, unbalanced, unoptimized, and potentially unstable.  They exist to allow testing and feedback of the system as it moves toward a completed state.
+
+**The pre-release roadmap is subject to change**
+
 * **1.0-pre0**
-  * network optimization
+  * AI improvements
+  * rebalance energy, food, breath
 * **1.0-pre1**
-  * graphics replacement
-* **1.0-rc1**
+  * add missing items
+  * basic "creative mode"
+* **1.0-pre2**
+  * world-gen
+* **1.0-pre3**
+  * network stress test
+  * network optimization
+* **1.0-pre4**
+  * logic loop stress test
   * logic loop optimization
+* **1.0-pre5**
+  * graphics replacement
+
+
+## Release candidates
+
+Any build labelled **rc** should be assumed to be representative of the finished product.  While changes related to bugs, optimization, and balance could be made here, changes should be minimal at this point.
+
+* **1.0-rc0**
+  * versioned storage and network
 
 
 ## Future ideas for post-1.0 release
