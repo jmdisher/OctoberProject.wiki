@@ -53,19 +53,21 @@ Anything labelled as **pre** should be considered rough and unfinished but shoul
 
 **The pre-release roadmap should be considered a rough sketch and is subject to change**
 
-* **1.0-pre0**
+* **1.0-pre0** ([released 2024-06-27](https://github.com/jmdisher/OctoberProject/releases/tag/v1.0-pre0) - [client](https://github.com/jmdisher/OctoberPlains/releases/tag/v1.0-pre0))
   * AI improvements
   * rebalance energy, food, breath
 * **1.0-pre1**
   * add missing items
   * basic "creative mode"
-  * make AI movements seem a bit more fluid
+  * make AI movements seem a bit more fluid and prevent creatures standing on top of each other
   * created paginated/scrollable inventory and crafting UIs
 * **1.0-pre2**
   * world-gen
+  * storage versioning
 * **1.0-pre3**
   * network stress test
   * network optimization
+  * network versioning
 * **1.0-pre4**
   * logic loop stress test
   * logic loop optimization
