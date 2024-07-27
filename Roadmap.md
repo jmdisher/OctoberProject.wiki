@@ -51,7 +51,7 @@ Anything labelled as a **demo** should be considered a _very rough_ tech demo.  
 
 Anything labelled as **pre** should be considered rough and unfinished but should include all the core mechanics planned for the final release.  These releases are likely to still feel unfinished, unbalanced, unoptimized, and potentially unstable.  They exist to allow testing and feedback of the system as it moves toward a completed state.
 
-**The pre-release roadmap is subject to change**
+**The pre-release roadmap should be considered a rough sketch and is subject to change**
 
 * **1.0-pre0**
   * AI improvements
@@ -59,6 +59,8 @@ Anything labelled as **pre** should be considered rough and unfinished but shoul
 * **1.0-pre1**
   * add missing items
   * basic "creative mode"
+  * make AI movements seem a bit more fluid
+  * created paginated/scrollable inventory and crafting UIs
 * **1.0-pre2**
   * world-gen
 * **1.0-pre3**
