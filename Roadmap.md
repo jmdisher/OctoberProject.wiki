@@ -61,18 +61,21 @@ Anything labelled as **pre** should be considered rough and unfinished but shoul
   * basic "creative mode"
   * make AI movements seem a bit more fluid and prevent creatures standing on top of each other
   * created paginated/scrollable inventory and crafting UIs
-* **1.0-pre2**
+* **1.0-pre2** ([released 2024-08-22](https://github.com/jmdisher/OctoberProject/releases/tag/v1.0-pre2) - [client](https://github.com/jmdisher/OctoberPlains/releases/tag/v1.0-pre2))
   * world-gen
   * storage versioning
   * dynamic config changes via console (peaceful/hostile world and per-player creative/survival)
 * **1.0-pre3**
+  * sky lighting and time of day mechanic
+  * re-balance ore distribution in world-gen
+* **1.0-pre4**
   * network stress test
   * network optimization
   * network versioning
-* **1.0-pre4**
+* **1.0-pre5**
   * logic loop stress test
   * logic loop optimization
-* **1.0-pre5**
+* **1.0-pre6**
   * graphics replacement
 
 
