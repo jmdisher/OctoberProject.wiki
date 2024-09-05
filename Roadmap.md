@@ -65,7 +65,7 @@ Anything labelled as **pre** should be considered rough and unfinished but shoul
   * world-gen
   * storage versioning
   * dynamic config changes via console (peaceful/hostile world and per-player creative/survival)
-* **1.0-pre3**
+* **1.0-pre3** ([released 2024-09-05](https://github.com/jmdisher/OctoberProject/releases/tag/v1.0-pre3) - [client](https://github.com/jmdisher/OctoberPlains/releases/tag/v1.0-pre3))
   * sky lighting and time of day mechanic
   * re-balance ore distribution in world-gen
 * **1.0-pre4**
@@ -76,6 +76,8 @@ Anything labelled as **pre** should be considered rough and unfinished but shoul
   * logic loop stress test
   * logic loop optimization
 * **1.0-pre6**
+  * placeholder audio
+* **1.0-pre7**
   * graphics replacement
 
 
@@ -84,7 +86,7 @@ Anything labelled as **pre** should be considered rough and unfinished but shoul
 Any build labelled **rc** should be assumed to be representative of the finished product.  While changes related to bugs, optimization, and balance could be made here, changes should be minimal at this point.
 
 * **1.0-rc0**
-  * versioned storage and network
+  * misc polish
 
 
 ## Future ideas for post-1.0 release
