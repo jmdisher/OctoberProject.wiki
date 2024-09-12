@@ -68,7 +68,7 @@ Anything labelled as **pre** should be considered rough and unfinished but shoul
 * **1.0-pre3** ([released 2024-09-05](https://github.com/jmdisher/OctoberProject/releases/tag/v1.0-pre3) - [client](https://github.com/jmdisher/OctoberPlains/releases/tag/v1.0-pre3))
   * sky lighting and time of day mechanic
   * re-balance ore distribution in world-gen
-* **1.0-pre4**
+* **1.0-pre4** ([released 2024-09-12](https://github.com/jmdisher/OctoberProject/releases/tag/v1.0-pre4) - [client](https://github.com/jmdisher/OctoberPlains/releases/tag/v1.0-pre4))
   * network stress test
   * network optimization
   * network versioning
