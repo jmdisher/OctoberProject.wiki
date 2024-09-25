@@ -72,13 +72,11 @@ Anything labelled as **pre** should be considered rough and unfinished but shoul
   * network stress test
   * network optimization
   * network versioning
-* **1.0-pre5**
+* **1.0-pre5** ([released 2024-09-25](https://github.com/jmdisher/OctoberProject/releases/tag/v1.0-pre5) - [client](https://github.com/jmdisher/OctoberPlains/releases/tag/v1.0-pre5))
   * logic loop stress test
   * logic loop optimization
 * **1.0-pre6**
   * placeholder audio
-* **1.0-pre7**
-  * graphics replacement
 
 
 ## Release candidates
@@ -86,7 +84,8 @@ Anything labelled as **pre** should be considered rough and unfinished but shoul
 Any build labelled **rc** should be assumed to be representative of the finished product.  While changes related to bugs, optimization, and balance could be made here, changes should be minimal at this point.
 
 * **1.0-rc0**
-  * misc polish
+  * early-game tools
+  * misc polish and balancing
 
 
 ## Future ideas for post-1.0 release
