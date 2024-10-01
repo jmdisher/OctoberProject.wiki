@@ -75,7 +75,7 @@ Anything labelled as **pre** should be considered rough and unfinished but shoul
 * **1.0-pre5** ([released 2024-09-25](https://github.com/jmdisher/OctoberProject/releases/tag/v1.0-pre5) - [client](https://github.com/jmdisher/OctoberPlains/releases/tag/v1.0-pre5))
   * logic loop stress test
   * logic loop optimization
-* **1.0-pre6**
+* **1.0-pre6** ([released 2024-10-01](https://github.com/jmdisher/OctoberProject/releases/tag/v1.0-pre6) - [client](https://github.com/jmdisher/OctoberPlains/releases/tag/v1.0-pre6))
   * placeholder audio
 
 
@@ -85,7 +85,8 @@ Any build labelled **rc** should be assumed to be representative of the finished
 
 * **1.0-rc0**
   * early-game tools
-  * misc polish and balancing
+  * possibly adding a bed to reset the day and set spawn
+  * misc polish and balancing (mostly increasing resource spawn rates and locations)
 
 
 ## Future ideas for post-1.0 release
