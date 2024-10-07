@@ -83,7 +83,7 @@ Anything labelled as **pre** should be considered rough and unfinished but shoul
 
 Any build labelled **rc** should be assumed to be representative of the finished product.  While changes related to bugs, optimization, and balance could be made here, changes should be minimal at this point.
 
-* **1.0-rc0**
+* **1.0-rc0** ([released 2024-10-07](https://github.com/jmdisher/OctoberProject/releases/tag/v1.0-rc0) - [client](https://github.com/jmdisher/OctoberPlains/releases/tag/v1.0-rc0))
   * early-game tools
   * possibly adding a bed to reset the day and set spawn
   * misc polish and balancing (mostly increasing resource spawn rates and locations)
