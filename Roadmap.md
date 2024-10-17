@@ -1,5 +1,48 @@
-Here is a sketch of the rough project plan for OctoberProject (much of this also applies to [OctoberPlains](https://github.com/jmdisher/OctoberPlains)).
+Here is a sketch of the rough project plan for OctoberProject 2.0 and [OctoberPeaks](https://github.com/jmdisher/OctoberPeaks).
 
+
+## Plans for OctoberPeaks (OctoberProject 2.0)
+
+OctoberPeaks is a new client for OctoberProject, unrelated to OctoberPlains.  It is intended to be an interface for the same OctoberProject game library (likely compatible with the same server) but with a completely different interface (a more Minecraft-like first-person perspective).
+
+Since the core functionality already exists in OctoberProject, there will be no `demo` release timeframe.  Instead, development will begin with `pre` releases.
+
+**NOTE:  This plan is not set in stone and is subject to change.**
+
+* **1.0-pre0**
+  * initial client implementation (with first-person interface and 3D perspective)
+  * non-air blocks and entities all rendered as opaque rectangular prisms with no textures
+  * ray-casting for block selection and interaction
+  * window manager brought over from OctoberPlains
+* **1.0-pre1**
+  * add initial textures (all models still cubes)
+* **1.0-pre2**
+  * render lighting
+  * improve rendering of water to layer reasonably instead of being blocky
+* **1.0-pre3**
+  * make movement fluid, not locking to grid
+  * make "looking" direction part of entity
+  * (these will require OctoberProject v1.1)
+* **1.0-pre4**
+  * true models where required
+* **1.0-pre5**
+  * further UI cues to make action/injury/etc more obvious
+
+### Release Candidates
+
+* **1.0-rc0**
+  * audio
+
+
+## Future ideas not yet in plan
+
+* **electricity** - this was pushed out as it will do little to drive the actual design and implementation and can be added on top, as a feature.  This may change if it is determined to be a useful way of exposing possible design directions
+* **riding entities** - there are still some open questions regarding how generalized to make this (for example, can multiple players be in the same *vehicle*?)
+
+
+***
+
+This section is historical information regarding the development of OctoberProject 1.0 and OctoberPlains.
 
 ## Demo releases
 
@@ -89,7 +132,9 @@ Any build labelled **rc** should be assumed to be representative of the finished
   * misc polish and balancing (mostly increasing resource spawn rates and locations)
 
 
-## Future ideas for post-1.0 release
+## Final 1.0 release of OctoberPlains
 
-* **electricity** - this was pushed out as it will do little to drive the actual design and implementation and can be added on top, as a feature.  This may change if it is determined to be a useful way of exposing possible design directions
-* **riding entities** - there are still some open questions regarding how generalized to make this (for example, can multiple players be in the same *vehicle*?)
+The final 1.0 release of OctoberPlains is now available:  (released 2024-10-16)
+
+* [server](https://github.com/jmdisher/OctoberProject/releases/tag/v1.0)
+* [client](https://github.com/jmdisher/OctoberPlains/releases/tag/v1.0))
