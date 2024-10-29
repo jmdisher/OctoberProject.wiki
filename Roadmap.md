@@ -9,7 +9,7 @@ Since the core functionality already exists in OctoberProject, there will be no 
 
 **NOTE:  This plan is not set in stone and is subject to change.**
 
-* **1.0-pre0**
+* **1.0-pre0** ([released 2024-10-29](https://github.com/jmdisher/OctoberPeaks/releases/tag/v1.0-pre0))
   * initial client implementation (with first-person interface and 3D perspective)
   * non-air blocks and entities all rendered as opaque rectangular prisms with no textures
   * ray-casting for block selection and interaction
