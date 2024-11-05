@@ -14,7 +14,7 @@ Since the core functionality already exists in OctoberProject, there will be no 
   * non-air blocks and entities all rendered as opaque rectangular prisms with no textures
   * ray-casting for block selection and interaction
   * window manager brought over from OctoberPlains
-* **1.0-pre1**
+* **1.0-pre1** ([released 2024-11-04](https://github.com/jmdisher/OctoberPeaks/releases/tag/v1.0-pre1))
   * add initial textures (all models still cubes)
 * **1.0-pre2**
   * render lighting
