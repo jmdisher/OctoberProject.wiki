@@ -16,7 +16,7 @@ Since the core functionality already exists in OctoberProject, there will be no 
   * window manager brought over from OctoberPlains
 * **1.0-pre1** ([released 2024-11-04](https://github.com/jmdisher/OctoberPeaks/releases/tag/v1.0-pre1))
   * add initial textures (all models still cubes)
-* **1.0-pre2**
+* **1.0-pre2** ([released 2024-11-11](https://github.com/jmdisher/OctoberPeaks/releases/tag/v1.0-pre2))
   * render lighting
   * improve rendering of water to layer reasonably instead of being blocky
 * **1.0-pre3**
@@ -137,4 +137,4 @@ Any build labelled **rc** should be assumed to be representative of the finished
 The final 1.0 release of OctoberPlains is now available:  (released 2024-10-16)
 
 * [server](https://github.com/jmdisher/OctoberProject/releases/tag/v1.0)
-* [client](https://github.com/jmdisher/OctoberPlains/releases/tag/v1.0))
+* [client](https://github.com/jmdisher/OctoberPlains/releases/tag/v1.0)
