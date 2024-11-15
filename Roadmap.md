@@ -19,7 +19,7 @@ Since the core functionality already exists in OctoberProject, there will be no 
 * **1.0-pre2** ([released 2024-11-11](https://github.com/jmdisher/OctoberPeaks/releases/tag/v1.0-pre2))
   * render lighting
   * improve rendering of water to layer reasonably instead of being blocky
-* **1.0-pre3**
+* **1.0-pre3** ([released 2024-11-16](https://github.com/jmdisher/OctoberPeaks/releases/tag/v1.0-pre3))
   * make movement fluid, not locking to grid
   * make "looking" direction part of entity
   * (these will require OctoberProject v1.1)
