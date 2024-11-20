@@ -23,7 +23,7 @@ Since the core functionality already exists in OctoberProject, there will be no 
   * make movement fluid, not locking to grid
   * make "looking" direction part of entity
   * (these will require OctoberProject v1.1)
-* **1.0-pre4**
+* **1.0-pre4** ([released 2024-11-20](https://github.com/jmdisher/OctoberPeaks/releases/tag/v1.0-pre4))
   * true models where required
 * **1.0-pre5**
   * further UI cues to make action/injury/etc more obvious
