@@ -27,11 +27,15 @@ Since the core functionality already exists in OctoberProject, there will be no 
   * true models where required
 * **1.0-pre5**
   * further UI cues to make action/injury/etc more obvious
+  * various bug fixes
 
 ### Release Candidates
 
 * **1.0-rc0**
   * audio
+  * improved models
+  * more UI cues (entity injury)
+  * network-handling optimization
 
 
 ## Future ideas not yet in plan
