@@ -42,6 +42,7 @@ Since the core functionality already exists in OctoberProject, there will be no 
   * network-handling optimization
   * fake lighting updates in SpeculativeProjection
   * eliminate some z-fighting issues
+  * sky
 
 
 ## Future ideas not yet in plan
