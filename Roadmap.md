@@ -25,8 +25,12 @@ Since the core functionality already exists in OctoberProject, there will be no 
   * (these will require OctoberProject v1.1)
 * **1.0-pre4** ([released 2024-11-20](https://github.com/jmdisher/OctoberPeaks/releases/tag/v1.0-pre4))
   * true models where required
-* **1.0-pre5**
+* **1.0-pre5** ([released 2024-12-04](https://github.com/jmdisher/OctoberPeaks/releases/tag/v1.0-pre5))
   * further UI cues to make action/injury/etc more obvious
+  * "repair" blocks
+  * fall damage
+  * pause/resume in single-player
+  * move ground inventories, instead of destroying them, when placing a block
   * various bug fixes
 
 ### Release Candidates
@@ -36,6 +40,8 @@ Since the core functionality already exists in OctoberProject, there will be no 
   * improved models
   * more UI cues (entity injury)
   * network-handling optimization
+  * fake lighting updates in SpeculativeProjection
+  * eliminate some z-fighting issues
 
 
 ## Future ideas not yet in plan
