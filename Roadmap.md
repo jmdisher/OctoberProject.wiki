@@ -35,7 +35,7 @@ Since the core functionality already exists in OctoberProject, there will be no 
 
 ### Release Candidates
 
-* **1.0-rc0**
+* **1.0-rc0** ([released 2024-12-20](https://github.com/jmdisher/OctoberPeaks/releases/tag/v1.0-rc0))
   * audio
   * improved models
   * more UI cues (entity injury)
