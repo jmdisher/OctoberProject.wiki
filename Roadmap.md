@@ -1,7 +1,9 @@
-Here is a sketch of the rough project plan for OctoberProject 2.0 and [OctoberPeaks](https://github.com/jmdisher/OctoberPeaks).
+Here is a sketch of the rough project plan for OctoberProject 1.x and [OctoberPeaks](https://github.com/jmdisher/OctoberPeaks).
+
+The roadmap for OctoberPeaks 2.0 (which will driver OctoberProject 2.0 development) can be found here:  https://github.com/jmdisher/OctoberPeaks/wiki/Roadmap-(2.0)
 
 
-## Plans for OctoberPeaks (OctoberProject 2.0)
+## Plans for OctoberPeaks 1.0 (OctoberProject 1.x beyond 1.0)
 
 OctoberPeaks is a new client for OctoberProject, unrelated to OctoberPlains.  It is intended to be an interface for the same OctoberProject game library (likely compatible with the same server) but with a completely different interface (a more Minecraft-like first-person perspective).
 
