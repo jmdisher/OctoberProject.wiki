@@ -46,6 +46,9 @@ Since the core functionality already exists in OctoberProject, there will be no 
   * eliminate some z-fighting issues
   * sky
 
+### Release Build
+
+The [OctoberPeaks 1.0](https://github.com/jmdisher/OctoberPeaks/releases/tag/v1.0) build was released on 2024-12-27, representing feature parity with OctoberPlains.
 
 ## Future ideas not yet in plan
 
