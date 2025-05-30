@@ -4,6 +4,28 @@ An Entity is the in-game representation of a player.  Notably, this means that i
 1. How should the movement command be encoded such that it doesn't allow cheating but can also represent the player's intended movements as well as passive movements such as falling?
 
 
+## Client-side, full-tick movements, layered with other actions (OctoberProject 1.7)
+
+**Client-server considerations**:  Attempts to allow hybrid client-server location control have always run into issues with synchronization so, even though they avoid many forms of cheating, they should not be considered.  Server-side validation must be applied in order to avoid both conflicts and client-side cheating.
+
+**Continuous/discrete considerations**:  Previous attempts to create one movement action per frame, during movement, required complex server-side action scheduling and also resulted in rounding errors and would cause problems with higher frame-rates on the client.  This means that it would be preferable for a design to permit at max 1 action from the client, per server-side tick.  Given that the default tick time is 50 ms, this shouldn't cause too much loss of movement precision.  Additionally, this means that some actions need to be combined into one (for example, running and jumping), which is a new requirement.
+
+**Sketch of approach**:
+
+* the client will need to accumulate partial movements in front of SpeculativeProjection for packaging into full 1-tick movements
+* this new movement action will need to support nested "meanwhile" actions (jump, eat, craft, break, place, etc)
+* likely, the movement action will be the only action the client can send (meaning they will often be no-ops, just to contain the meanwhile)
+* the movement action will need to describe how the movement should be interpreted (standing, walking, running, swimming) in order to determine the cost and maximum movement thresholds (meanwhile may further restrict this - for example, crafting might only be accepted while "standing" while jumping will increase the upward velocity)
+* the action will send the ending location and velocity.  The location can be validated by checking if there is a path within the movement limit while velocity validation is still **TBD**.  Velocity can't be fully determined by the server since, for example, it doesn't know if a jump was at the beginning or ending of the tick, nor what specific path the entity took (it is hit a ceiling, etc)
+* collision with blocks will be accounted for in this action
+* collision with other entities will be account for in this action
+
+
+***
+
+Previous thoughts/designs below...
+
+
 ## Quasi-continuous versus discrete
 
 The OctoberPlains client is written against LibGDX and so the obvious way to capture player commands is by sampling keyboard and mouse state at the beginning of each frame.
