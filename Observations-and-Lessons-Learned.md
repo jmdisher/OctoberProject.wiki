@@ -24,6 +24,15 @@ This created complexity on the server as it meant that it needed to schedule an 
 
 **Conclusion**:  Treat all operations as either instantaneous or incremental, treating the current fragment of the operation as "completed before now" not "pending into the future from now".  This required adding some additional state (the entity now needs to know its "progress" in some operation) but means that other clients can see the action as it is happening (as opposed to after it is done) and any other operation can be interleaved with it.
 
-The server just has a budget of how much an entity can do within a given logical tick and will schedule items until that budget is full (also allowing for partially-complete "in progress" actions to avoid slack in the budget).  This also made detecting when a client is flooding the server or too far behind far easier:  If the backlog of not-yet-scheduled operations is too long, disconnect them.
 
-This will also allow client-side network optimizations in the future where it can coalesce outgoing packets which haven't yet been sent.
+## 3) Make inconsistencies in how to account for time a client-side problem
+
+The server works in discrete time intervals called "ticks", defined by its configuration (default, as of [v1.15](https://github.com/jmdisher/OctoberProject/releases/tag/v1.15), is `50 ms`).  The client, on the other hand, operates in a more real-time environment where actions are taken within units of "frames" (which can vary between clients and within clients).  How do we reconcile this?
+
+Initially, the client's actions included this frame time, as one was sent per frame.  This caused 3 big problems:
+
+1. This required that the server schedule these actions before running them, accounting for slack at the end of a tick in order to not cause the client to drift further out of sync.  This was a bizarre and non-trivial piece of logic to put in the critical path.
+1. A consequence of this including tick time is that rounding errors would become potentially large, and would vary by client configuration.  For example, there was a problem where a player couldn't sink into lava unless they stopped moving since the viscosity was high enough that any horizontal movement would cause tiny movement actions which would result in rounding any vertical movement to zero.
+1. This caused a lot of strain on the `SpeculativeProjection` as being marginally out of sync with a server could involve dozens of these speculative changes.  Similarly, it required much more network chatter.
+
+**Conclusion**:  Make this entirely a client-side problem.  Tell the client how long a server tick is, when they connect, and rely on them to pack actions into units of that size.  This resulted in the creation of the `MovementAccumulator`, on the client, but removal of all of these rounding errors or scheduling considerations from the server.  The server now schedules any internally-scheduled actions against an Entity and up to one action for that Entity from the network.
