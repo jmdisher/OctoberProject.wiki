@@ -1,6 +1,6 @@
 The server runs an interactive console in the terminal where it is started which allows for basic interaction with the running server instance.
  
-The content on this page was created based on version [1.0-pre5](https://github.com/jmdisher/OctoberProject/releases/tag/v1.0-pre5) so may be out of date if you are using something more recent.
+The content on this page was created based on version [1.15](https://github.com/jmdisher/OctoberProject/releases/tag/v1.15) so may be out of date if you are using something more recent.
 
 # Command list (all case-insensitive)
 
@@ -17,3 +17,6 @@ The content on this page was created based on version [1.0-pre5](https://github.
 * `!MESSAGE <client_id> message...` - Sends a direct message to the given client
 * `!BROADCAST message...` - Sends the given message to all connected clients
 * `!SAMPLE` - Collects internal performance stats for the next few seconds of execution and prints them when done
+* `!SPAWN <creature_id> <x> <y> <z>` - Spawns a creature of the given type at the given x/y/z world coordinates
+* `!FIND_NEAREST_BLOCK <block_id> <x> <y> <z>` - Finds the closest instance of `block_id` to the given x/y/z world coordinates (searches only currently loaded world cuboids)
+
