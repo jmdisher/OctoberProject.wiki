@@ -1,3 +1,8 @@
+This page is kept here only for historical reasons as the approach described, which was applied in OctoberProject 1.7, has been in use since then and has worked without issue.
+
+
+***
+
 An Entity is the in-game representation of a player.  Notably, this means that it can move.  This introduces 2 questions:
 
 1. How can the quasi-continuous experience of the client UI best be turned into discrete packets of meaning for the core game logic?
