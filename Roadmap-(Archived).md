@@ -1,8 +1,6 @@
-This page is only preserved for historical context but was the master roadmap for OctoberProject development, up until OctoberPeaks 1.0.  Since then, OctoberPeaks is considered the primary consumer of OctoberProject so it is driving the plans/development.
+**This page is only preserved for historical context but was the master roadmap for OctoberProject development, up until OctoberPeaks 1.0.  Since then, OctoberPeaks is considered the primary consumer of OctoberProject so it is driving the plans/development.**
 
-Plans for OctoberPeaks 1.x (and remaining OctoberProject 1.x) can be found here:  https://github.com/jmdisher/OctoberPeaks/wiki/Raodmap-(1.x)
-
-Longer-term future plans for OctoberPeaks 2.0 (and OctoberProject 2.0) can be found here:  https://github.com/jmdisher/OctoberPeaks/wiki/Roadmap-(2.0)
+Plans for OctoberPeaks 1.x (and remaining OctoberProject 1.x) can be found here:  https://github.com/jmdisher/OctoberPeaks/wiki/Roadmap-(1.x)
 
 
 ## Plans for OctoberPeaks 1.0 (OctoberProject 1.x beyond 1.0)
