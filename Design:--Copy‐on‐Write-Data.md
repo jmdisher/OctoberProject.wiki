@@ -1,0 +1,10 @@
+As described in the section on parallel logic, the core system makes significant use of copy-on-write data structures.
+
+There are 2 key reasons to use this approach:
+
+1. This means that no locking is required through most of the system (only a few hand-off points and thread synchronization points, not general data access)
+1. Any component can read this data at any time without blocking any other or requiring a specific version of the data (as these read-only instances may be old)
+
+At a high-level, the core logic engine in [TickRunner](https://github.com/jmdisher/OctoberProject/blob/master/october-server/src/main/java/com/jeffdisher/october/ticks/TickRunner.java) can be considered a transformer function which converts a previous read-only [TickSnapshot](https://github.com/jmdisher/OctoberProject/blob/master/october-server/src/main/java/com/jeffdisher/october/ticks/TickSnapshot.java) into a next read-only `TickSnapshot`.  Internally, the `TickRunner` doesn't use a `TickSnapshot` but a similar (and also read-only) structure called [TickMaterials](https://github.com/jmdisher/OctoberProject/blob/98b010d38df2c7de56916ce33cbf8b7876cacd59/october-server/src/main/java/com/jeffdisher/october/ticks/TickMaterials.java).
+
+The `TickSnapshot` is consumed by a few different pieces of the system, where this shared instance can be safely accessed without any locking or blocking.  Notably, the [ServerStateManager](https://github.com/jmdisher/OctoberProject/blob/98b010d38df2c7de56916ce33cbf8b7876cacd59/october-server/src/main/java/com/jeffdisher/october/server/ServerStateManager.java) consumes this instance in order to determine what cuboids should be loaded/stored and what information needs to be sent to connected network clients.  This copy-on-write design means that these operations never block the execution of the next tick.
